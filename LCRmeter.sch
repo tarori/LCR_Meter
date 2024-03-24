@@ -4343,7 +4343,7 @@ type 0207, grid 2.5 mm</description>
 <part name="FB6" library="my_rcl" deviceset="FB" device=""/>
 <part name="R57" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
 <part name="R58" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
-<part name="R59" library="my_rcl" deviceset="R" device="-2012" value="PTC"/>
+<part name="R59" library="my_rcl" deviceset="R" device="-3216" value="PTC"/>
 <part name="Q1" library="my_ic" deviceset="NPN" device="2SC3325" value="NPN"/>
 <part name="R60" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
 <part name="R61" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
