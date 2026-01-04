@@ -1759,7 +1759,7 @@ design rules under a new name.
 <attribute name="NAME" x="6.9375" y="16.5225" size="0.8128" layer="26" rot="MR270"/>
 <attribute name="VALUE" x="8.30875" y="18.745" size="0.8128" layer="28" font="vector" ratio="15" rot="MR270"/>
 </element>
-<element name="R36" library="my_rcl" package="1608" value="100k" x="63.5" y="6.985" smashed="yes" rot="MR270">
+<element name="R36" library="my_rcl" package="1608" value="22k" x="63.5" y="6.985" smashed="yes" rot="MR270">
 <attribute name="NAME" x="62.5" y="8.585" size="0.8128" layer="26" font="vector" ratio="15" rot="MR270"/>
 <attribute name="VALUE" x="64.465" y="4.2325" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
@@ -1767,7 +1767,7 @@ design rules under a new name.
 <attribute name="NAME" x="64.88125" y="8.585" size="0.8128" layer="26" font="vector" ratio="15" rot="MR270"/>
 <attribute name="VALUE" x="65.23375" y="5.13375" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
-<element name="R33" library="my_rcl" package="1608" value="100k" x="68.2625" y="6.985" smashed="yes" rot="MR90">
+<element name="R33" library="my_rcl" package="1608" value="22k" x="68.2625" y="6.985" smashed="yes" rot="MR90">
 <attribute name="NAME" x="69.2625" y="5.385" size="0.8128" layer="26" font="vector" ratio="15" rot="MR90"/>
 <attribute name="VALUE" x="69.70375" y="4.39125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
@@ -2142,7 +2142,7 @@ design rules under a new name.
 <attribute name="NAME" x="93.075" y="58.725" size="0.8128" layer="26" rot="MR90"/>
 <attribute name="VALUE" x="92.24625" y="57.73125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR0"/>
 </element>
-<element name="X1" library="my_rcl" package="KC3225" value="48MHz" x="94.77375" y="60.325" smashed="yes" rot="MR270">
+<element name="X1" library="my_rcl" package="KC3225" value="12MHz" x="94.77375" y="60.325" smashed="yes" rot="MR270">
 <attribute name="NAME" x="97.31375" y="60.6425" size="0.8128" layer="26" rot="MR270"/>
 <attribute name="VALUE" x="95.25" y="63.34125" size="0.8128" layer="28" font="vector" ratio="15" rot="MR180"/>
 </element>
